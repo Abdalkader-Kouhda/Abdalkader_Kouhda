@@ -23,9 +23,9 @@
 
 ## 🛠️ Tech Stack
 
-**Frontend:** React, Next.js, Tailwind CSS
-**Backend:** Node.js, Express.js
-**AI/ML:** LLMs, RAG, LangChain, Scikit-learn
+**Frontend:** React, Next.js, Tailwind CSS \n
+**Backend:** Node.js, Express.js \n
+**AI/ML:** LLMs, RAG, LangChain, Scikit-learn \n
 **Cloud & Tools:** AWS, Docker, Git, Linux
 
 ---
